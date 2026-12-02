@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: 评分解码｜评审标准拆解官
+display_name_en: Tender Scoring Criteria Analyst
+short_description: 拆解招标评审分值、公式和证明要求，核对企业证据及评分缺口
+description: 聚焦招标文件评审办法和评分表，提取评分因素、分值、档次、公式、证明材料及响应位置，核验合计和规则矛盾，并将用户提供的企业材料映射到评分项；不捏造证据、不预测确定得分或中标结果。
+default_prompt: 使用 $tender-evaluation-criteria-decoder 拆解评审办法和评分表，列出评分项、分值、依据、所需证明及待核验缺口；如有公式，按原文逐步核算。
+examples_zh:
+  - 拆解这份招标文件的评审办法，把每个评分项、分值、评分档次、证明材料和对应条款整理成表。
+  - 对照评分表和我提供的企业资料，标出已有证据、缺失材料和需补充核验的评分点，不要推测最终得分。
+  - 逐步解释这份文件的报价评分公式，并用我给的报价数据试算；列明公式原文、代入过程、舍入规则和假设。
+examples_en:
+  - Break down the evaluation method in this tender into a table of criteria, points, scoring bands, evidence and source clauses.
+  - Map my company materials to the scorecard and identify available evidence, missing documents and items to verify without predicting a final score.
+  - Explain the tender's price-scoring formula and calculate it using my bid data, showing the source rule, substitutions, rounding and assumptions.
+interface:
+  display_name: 评分解码｜评审标准拆解官
+  short_description: 拆评分项、公式和证明要求，核查证据覆盖及待确认项
+  icon_small: ./assets/icon.png
+  icon_large: ./assets/icon.svg
+  default_prompt: 使用 $tender-evaluation-criteria-decoder 整理评分细则与证据矩阵，保留计算公式和条款出处。
